@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta UTF-8>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="https://www.liontown.com/wp-content/themes/liontownresources/favicon.ico" />
+    <link rel="stylesheet" href="https://use.typekit.net/vip2dhw.css">
+
+    <title>Page not found - Liontown Ltd</title>
+    <meta name='robots' content='noindex, follow' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v27.4 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:title" content="Page not found - Liontown Ltd" />
+	<meta property="og:site_name" content="Liontown Ltd" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebSite","@id":"https:\/\/www.liontown.com\/#website","url":"https:\/\/www.liontown.com\/","name":"Liontown Ltd","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.liontown.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.liontown.com/wp-includes/css/dist/block-library/style.min.css?ver=6.9.4' type='text/css' media='all' />
+
+<link rel='stylesheet' id='editorskit-frontend-css' href='https://www.liontown.com/wp-content/plugins/block-options/build/style.build.css?ver=new' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--primary: #06224E;--wp--preset--color--dark-blue-high: #66b3ff;--wp--preset--color--dark-blue-medium: #99ccff;--wp--preset--color--dark-blue-light: #cce6ff;--wp--preset--color--secondary: #0080ff;--wp--preset--color--theme-orange: #ff6b00;--wp--preset--color--theme-orange-high: #ffa666;--wp--preset--color--theme-orange-medium: #ffc499;--wp--preset--color--theme-orange-light: #ffe1cc;--wp--preset--color--theme-grey-very-high: #999999;--wp--preset--color--theme-grey-high: #ACACAC;--wp--preset--color--theme-grey-medium: #C2C2C2;--wp--preset--color--theme-grey-normal: #E5E5E5;--wp--preset--color--theme-grey-light: #F5F5F5;--wp--preset--color--theme-blue: #16244D;--wp--preset--color--theme-green: #268235;--wp--preset--color--theme-red: #AD0A21;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: clamp(1rem, 0.909rem + 0.455vw, 1.25rem);--wp--preset--font-size--medium: clamp(1.5rem, 1.2272rem + 1.364vw, 2.25rem);--wp--preset--font-size--large: clamp(1.625rem, 1.3068rem + 1.591vw, 2.5rem);--wp--preset--font-size--x-large: clamp(1.75rem, 1.2954rem + 2.273vw, 3rem);--wp--preset--font-family--kanit: kanit;--wp--preset--font-family--public-sans: public sans;--wp--preset--font-family--roboto: roboto;--wp--preset--spacing--20: var(--block-padding);--wp--preset--spacing--30: calc( var(--block-padding) * 2);--wp--preset--spacing--40: calc( var(--block-padding) * 3);--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--spacing--10: calc( var(--block-padding) / 2);--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);--wp--custom--spacing--small: max(1.25rem, 5vw);--wp--custom--spacing--medium: clamp(2rem, 8vw, calc(4 * var(--wp--style--block-gap)));--wp--custom--spacing--large: clamp(4rem, 10vw, 8rem);--wp--custom--spacing--outer: var(--wp--custom--spacing--small, 1.25rem);--wp--custom--typography--font-size--gigantic: clamp(3rem, 6vw, 4rem);--wp--custom--typography--font-size--colossal: clamp(4rem, 8vw, 6.25rem);--wp--custom--typography--line-height--tiny: 1.2;--wp--custom--typography--line-height--small: 1.3;--wp--custom--typography--line-height--medium: 1.4;--wp--custom--typography--line-height--normal: 1.5;}:root { --wp--style--global--content-size: 1200px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks { padding-top: var(--wp--style--root--padding-top); padding-bottom: var(--wp--style--root--padding-bottom); }.has-global-padding { padding-right: var(--wp--style--root--padding-right); padding-left: var(--wp--style--root--padding-left); }.has-global-padding > .alignfull { margin-right: calc(var(--wp--style--root--padding-right) * -1); margin-left: calc(var(--wp--style--root--padding-left) * -1); }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) { padding-right: 0; padding-left: 0; }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) > .alignfull { margin-left: 0; margin-right: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{font-family: var(--wp--preset--font-family--kanit);font-size: var(--wp--preset--font-size--small);font-weight: 400;line-height: 1.5;}a:where(:not(.wp-element-button)){text-decoration: underline;}h1, h2, h3, h4, h5, h6{font-family: var(--wp--preset--font-family--kanit);font-weight: 600;line-height: 1.2;margin-top: 0;margin-bottom: 0;}h1{font-size: clamp(1.875rem, 1.1932rem + 3.409vw, 3.75rem);font-weight: 600;line-height: 1.4;}h2{font-size: clamp(1.75rem, 1.2954rem + 2.273vw, 3rem);font-weight: 600;line-height: 1.4;}h3{font-size: clamp(1.625rem, 1.3068rem + 1.591vw, 2.5rem);font-weight: 600;line-height: 1.4;}h4{font-size: clamp(1.625rem, 1.3068rem + 1.591vw, 2.5rem);font-weight: 600;line-height: 1.4;}h5{font-size: clamp(1.5rem, 1.2272rem + 1.364vw, 2.25rem);font-weight: 600;line-height: 1.4;}h6{font-size: clamp(1.5rem, 1.2272rem + 1.364vw, 2.25rem);font-weight: 600;line-height: 1.4;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-color: 1;border-width: 1;color: #fff;font-family: inherit;font-size: var(--wp--preset--font-size--small);font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-color{color: var(--wp--preset--color--primary) !important;}.has-dark-blue-high-color{color: var(--wp--preset--color--dark-blue-high) !important;}.has-dark-blue-medium-color{color: var(--wp--preset--color--dark-blue-medium) !important;}.has-dark-blue-light-color{color: var(--wp--preset--color--dark-blue-light) !important;}.has-secondary-color{color: var(--wp--preset--color--secondary) !important;}.has-theme-orange-color{color: var(--wp--preset--color--theme-orange) !important;}.has-theme-orange-high-color{color: var(--wp--preset--color--theme-orange-high) !important;}.has-theme-orange-medium-color{color: var(--wp--preset--color--theme-orange-medium) !important;}.has-theme-orange-light-color{color: var(--wp--preset--color--theme-orange-light) !important;}.has-theme-grey-very-high-color{color: var(--wp--preset--color--theme-grey-very-high) !important;}.has-theme-grey-high-color{color: var(--wp--preset--color--theme-grey-high) !important;}.has-theme-grey-medium-color{color: var(--wp--preset--color--theme-grey-medium) !important;}.has-theme-grey-normal-color{color: var(--wp--preset--color--theme-grey-normal) !important;}.has-theme-grey-light-color{color: var(--wp--preset--color--theme-grey-light) !important;}.has-theme-blue-color{color: var(--wp--preset--color--theme-blue) !important;}.has-theme-green-color{color: var(--wp--preset--color--theme-green) !important;}.has-theme-red-color{color: var(--wp--preset--color--theme-red) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-background-color{background-color: var(--wp--preset--color--primary) !important;}.has-dark-blue-high-background-color{background-color: var(--wp--preset--color--dark-blue-high) !important;}.has-dark-blue-medium-background-color{background-color: var(--wp--preset--color--dark-blue-medium) !important;}.has-dark-blue-light-background-color{background-color: var(--wp--preset--color--dark-blue-light) !important;}.has-secondary-background-color{background-color: var(--wp--preset--color--secondary) !important;}.has-theme-orange-background-color{background-color: var(--wp--preset--color--theme-orange) !important;}.has-theme-orange-high-background-color{background-color: var(--wp--preset--color--theme-orange-high) !important;}.has-theme-orange-medium-background-color{background-color: var(--wp--preset--color--theme-orange-medium) !important;}.has-theme-orange-light-background-color{background-color: var(--wp--preset--color--theme-orange-light) !important;}.has-theme-grey-very-high-background-color{background-color: var(--wp--preset--color--theme-grey-very-high) !important;}.has-theme-grey-high-background-color{background-color: var(--wp--preset--color--theme-grey-high) !important;}.has-theme-grey-medium-background-color{background-color: var(--wp--preset--color--theme-grey-medium) !important;}.has-theme-grey-normal-background-color{background-color: var(--wp--preset--color--theme-grey-normal) !important;}.has-theme-grey-light-background-color{background-color: var(--wp--preset--color--theme-grey-light) !important;}.has-theme-blue-background-color{background-color: var(--wp--preset--color--theme-blue) !important;}.has-theme-green-background-color{background-color: var(--wp--preset--color--theme-green) !important;}.has-theme-red-background-color{background-color: var(--wp--preset--color--theme-red) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-border-color{border-color: var(--wp--preset--color--primary) !important;}.has-dark-blue-high-border-color{border-color: var(--wp--preset--color--dark-blue-high) !important;}.has-dark-blue-medium-border-color{border-color: var(--wp--preset--color--dark-blue-medium) !important;}.has-dark-blue-light-border-color{border-color: var(--wp--preset--color--dark-blue-light) !important;}.has-secondary-border-color{border-color: var(--wp--preset--color--secondary) !important;}.has-theme-orange-border-color{border-color: var(--wp--preset--color--theme-orange) !important;}.has-theme-orange-high-border-color{border-color: var(--wp--preset--color--theme-orange-high) !important;}.has-theme-orange-medium-border-color{border-color: var(--wp--preset--color--theme-orange-medium) !important;}.has-theme-orange-light-border-color{border-color: var(--wp--preset--color--theme-orange-light) !important;}.has-theme-grey-very-high-border-color{border-color: var(--wp--preset--color--theme-grey-very-high) !important;}.has-theme-grey-high-border-color{border-color: var(--wp--preset--color--theme-grey-high) !important;}.has-theme-grey-medium-border-color{border-color: var(--wp--preset--color--theme-grey-medium) !important;}.has-theme-grey-normal-border-color{border-color: var(--wp--preset--color--theme-grey-normal) !important;}.has-theme-grey-light-border-color{border-color: var(--wp--preset--color--theme-grey-light) !important;}.has-theme-blue-border-color{border-color: var(--wp--preset--color--theme-blue) !important;}.has-theme-green-border-color{border-color: var(--wp--preset--color--theme-green) !important;}.has-theme-red-border-color{border-color: var(--wp--preset--color--theme-red) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-kanit-font-family{font-family: var(--wp--preset--font-family--kanit) !important;}.has-public-sans-font-family{font-family: var(--wp--preset--font-family--public-sans) !important;}.has-roboto-font-family{font-family: var(--wp--preset--font-family--roboto) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='concise-share-price-styles-css' href='https://www.liontown.com/wp-content/plugins/concise-asx/scss/share-price.css?ver=1.0' type='text/css' media='all' />
+<link rel='stylesheet' id='concise-announcement-list-styles-css' href='https://www.liontown.com/wp-content/plugins/concise-asx/blocks/announcement-list/list-styles.css?ver=1.0' type='text/css' media='all' />
+<link rel='stylesheet' id='fancybox-css' href='https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css?ver=6.9.4' type='text/css' media='all' />
+<link rel='stylesheet' id='slick-css' href='https://www.liontown.com/wp-content/themes/liontownresources/assets/css/slick.css?ver=6.9.4' type='text/css' media='all' />
+<link rel='stylesheet' id='vanilla-tabs-css-css' href='https://www.liontown.com/wp-content/themes/liontownresources/assets/css/vanilla-tabs.min.css?ver=6.9.4' type='text/css' media='all' />
+<link rel='stylesheet' id='custom-css' href='https://www.liontown.com/wp-content/themes/liontownresources/style.css?ver=6.9.4' type='text/css' media='all' />
+<style id='home-video-banner-style-inline-css' type='text/css'>
+
+        .home-video-banner {
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* default hide */
+		.home-video-banner .wp-block-cover__image-background {
+			opacity: 0;
+		}
+
+		/* show image on mobile/iOS fallback */
+		@media (max-width: 768px) {
+			.home-video-banner .wp-block-cover__image-background {
+				opacity: 1;
+			}
+		}
+
+        /* video wrapper */
+        .home-video-banner .video-background {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        /* PERFECT COVER (no black bars) */
+        .home-video-banner iframe {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+
+			width: 100vw;
+			height: 100vh;
+
+			/* force cover */
+			min-width: 100%;
+			min-height: 100%;
+
+			/* maintain 16:9 */
+			aspect-ratio: 16 / 9;
+
+			transform: translate(-50%, -50%) scale(1.15);
+
+			pointer-events: none;
+		}
+
+        /* Wider screens (landscape) */
+        @media (min-aspect-ratio: 16/9) {
+            .home-video-banner iframe {
+                width: 120vw;
+                height: 56.25vw; /* 16:9 */
+            }
+        }
+
+        /* Taller screens (portrait / mobile) */
+        @media (max-aspect-ratio: 16/9) {
+            .home-video-banner iframe {
+                width: 190vh; /* 16:9 */
+                height: 100%;
+            }
+        }
+
+        /* content above video */
+        .home-video-banner .wp-block-cover__inner-container {
+            position: relative;
+            z-index: 2;
+        }
+    
+/*# sourceURL=home-video-banner-style-inline-css */
+</style>
+<link rel='stylesheet' id='sib-front-css-css' href='https://www.liontown.com/wp-content/plugins/mailin/css/mailin-front.css?ver=6.9.4' type='text/css' media='all' />
+<script type="text/javascript" src="https://www.liontown.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://www.liontown.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="sib-front-js-js-extra">
+/* <![CDATA[ */
+var sibErrMsg = {"invalidMail":"Please fill out valid email address","requiredField":"Please fill out required fields","invalidDateFormat":"Please fill out valid date format","invalidSMSFormat":"Please fill out valid phone number"};
+var ajax_sib_front_object = {"ajax_url":"https://www.liontown.com/wp-admin/admin-ajax.php","ajax_nonce":"663cdffb53","flag_url":"https://www.liontown.com/wp-content/plugins/mailin/img/flags/"};
+//# sourceURL=sib-front-js-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.liontown.com/wp-content/plugins/mailin/js/mailin-front.js?ver=1775811290" id="sib-front-js-js"></script>
+<link rel="https://api.w.org/" href="https://www.liontown.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.liontown.com/xmlrpc.php?rsd" />
+<meta name="google-site-verification" content="BYLE08K_JGjV9Ic7jUBQjhxSwnE3rclRVN7ZZ2M30-U" />
+<meta name="google-site-verification" content="zgxTj5VPeqqyCNKxr25UEXzw6k-D6a-i84l-ziAAeXw" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NF5TG4R');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '665825544976425');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="Facebook"
+src="https://www.facebook.com/tr?id=665825544976425&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script type="text/javascript" src="https://cdn.by.wonderpush.com/sdk/1.1/wonderpush-loader.min.js" async></script>
+<script type="text/javascript">
+  window.WonderPush = window.WonderPush || [];
+  window.WonderPush.push(['init', {"customDomain":"https:\/\/www.liontown.com\/wp-content\/plugins\/mailin\/","serviceWorkerUrl":"wonderpush-worker-loader.min.js?webKey=be6ef9cc684c3647da369506c9c550b8e31a7c047ea7c229ab4789add9139e73","frameUrl":"wonderpush.min.html","webKey":"be6ef9cc684c3647da369506c9c550b8e31a7c047ea7c229ab4789add9139e73"}]);
+</script><link rel="icon" href="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/favicon.svg" type="image/svg+xml">		<style type="text/css" id="wp-custom-css">
+			@media (min-width: 1200px){
+	.search {
+			overflow: hidden;
+			overflow-y: scroll;
+	}
+	
+	.site-footer .footer-copyright .wp-block-columns .wp-block-column:first-child{flex-basis: 30%;}
+
+.site-footer .footer-copyright .wp-block-columns .wp-block-column:last-child{flex-basis: 70%;}
+	
+	.asx-video-iframe {margin-top: 0;    position: relative;padding-bottom: 28.338%;width: 50%;}
+}
+
+.ginput_container_hcaptcha {
+    display: flex;
+    justify-content: center;
+}
+
+.gform_confirmation_message {
+    text-align: center;
+    color: var(--wp--preset--color--primary) !important;
+}
+
+.temp-hide{
+	display: none!important;
+}
+
+
+/* .home.logged-in .is-style-home-banner.christmas-banner{display: none;} */
+/* .home .is-style-home-banner{display: none;}
+.home .is-style-home-banner.christmas-banner{display: flex;}
+.home .is-style-home-banner.christmas-banner h2:after{content: none;}
+.home .is-style-home-banner.christmas-banner h2{font-size: 22px;}
+
+@media (min-width: 782px){
+	.home .is-style-home-banner.christmas-banner h2{font-size: 26px;padding-bottom: 35px;}
+	.home .is-style-home-banner.christmas-banner p {font-size: 16px;}
+}
+
+@media (min-width: 992px){
+	.home .is-style-home-banner.christmas-banner h2{font-size: 30px;padding-bottom: 45px;}
+	.home .is-style-home-banner.christmas-banner p {font-size: 18px;}
+}
+
+@media (min-width: 1200px){
+	.home .is-style-home-banner.christmas-banner h2{font-size: 34px;padding-bottom: 50px;}
+	.home .is-style-home-banner.christmas-banner {min-height: 630px;}
+	.home .is-style-home-banner.christmas-banner p {font-size: 20px;}
+}
+
+@media (min-width: 1500px){
+	.home .is-style-home-banner.christmas-banner h2{font-size: 40px;padding-bottom: 55px;}
+	.home .is-style-home-banner.christmas-banner {min-height: 730px;}
+}
+
+@media(max-width: 781px){
+	.home .is-style-home-banner.christmas-banner p {font-size: 16px;}
+	.home .is-style-home-banner.christmas-banner p br{display: none!important;}
+}
+
+@media(max-width: 420px){
+	.home .is-style-home-banner.christmas-banner {min-height: 350px;padding-top: 36px;}
+	.home .is-style-home-banner.christmas-banner br{display: none!important;}
+} */
+
+.single-news .asx-date {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 22px;
+    font-weight: 300;
+}
+
+.hide-text-now {font-size: 0px!important;}
+.hide-text-now a{font-size: 0px!important;}
+
+p.sample-link a:after {
+    position: absolute;
+    display: block;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    content: '';
+}
+
+/* New Styles */
+.ek-linked-block.is-style-esg-cover .wp-block-cover__inner-container {
+	position: unset;
+}
+
+@media (min-width: 1200px) {
+    .is-style-esg-cover .play-icon {
+        left: -22px;
+    }
+}
+
+
+
+@media (min-width: 1200px) {
+	
+	
+.site-footer .wp-block-navigation ul {
+        margin-bottom: 0;
+        margin-left: 0;
+        margin-top: 0;
+        padding-left: 0;
+    }
+
+
+.single-news.logged-in .site-footer .footer-middle .wp-block-columns.acknowledge-section .wp-block-column:first-child{flex-basis: 100%}
+
+.single-news.logged-in .site-footer .footer-middle .wp-block-columns.wp-container-26 {
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+	
+	.single-news.logged-in .site-footer .footer-middle .wp-block-columns.wp-container-26 .wp-block-column{
+          flex-basis: 0;
+        flex-grow: 1;
+    }
+	
+    .single-news.logged-in .site-footer .footer-middle .wp-block-columns.wp-container-26 .wp-block-column:first-child {
+        flex-basis: 14%;
+    }
+	
+}		</style>
+		</head>
+
+<body class="error404 wp-theme-liontownresources">
+    <a class="skip-link" href="#content">Skip to main content</a>
+
+    <header class="site-header wp-block-template-part">
+        <div class="header-search-box">
+            <div class="wp-block-group alignfull has-global-padding is-layout-constrained">
+                <div class="header-search-box-form">
+                    <a class="header_search_box_close" href="javascript:void(0)"  onClick="showsearch(0);">CLOSE</a>
+                    <form action="https://www.liontown.com/" method="get" class="search_form" id="search_form">
+                        <input type="text" name="s" class="header_search_textbox" id="s" placeholder="Search" value="" required />
+                        <button type="submit" class="header_search_btn"></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="wp-block-group alignfull header-top has-global-padding is-layout-constrained">
+            <div class="wp-block-group is-content-justification-space-between is-layout-flex">
+                <div class="header-annouce">
+                    <p>Half-Year Financial Results: <a href="https://www.liontown.com/latest-news/fy26-half-year-financial-results/">Watch the investor webcast recording</a></p>
+                </div>
+                <div class="header-social">
+                    <ul class="header-social-list">
+                        <li><a href="https://www.facebook.com/liontownres/" target="_blank"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/fb.svg" /></a></li>                        <li><a href="https://x.com/LiontownRes" target="_blank"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/header-twitter-icon.svg" /></a></li>                        <li><a href="https://www.instagram.com/liontownres/" target="_blank"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/instagram.svg" /></a></li>                        <li><a href="https://www.youtube.com/@LiontownRes" target="_blank"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/youtube.svg" /></a></li>                        <li><a href="https://au.linkedin.com/company/liontown-resources-limited" target="_blank"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/linkedin.svg" /></a></li>                    </ul>
+                                        <ul class="header-contact-list">
+                        <li><a href="https://www.liontown.com/contact-us/">Contact</a></li>
+                    </ul>
+                                    </div>
+            </div>
+        </div>
+
+        <div class="wp-block-group alignfull header-middle has-global-padding is-layout-constrained">
+            <div class="wp-block-group is-content-justification-space-between is-layout-flex wp-container-4">
+                <div class="wp-block-group is-layout-flex">
+                    <div class="wp-block-site-logo">
+                        <a href="https://www.liontown.com" class="custom-logo-link" rel="home" aria-current="page"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/logo.svg" class="custom-logo" alt="Liontown Ltd" ></a>
+                    </div>
+                    
+                </div>
+                <div class="navbar">
+                    <div class="navbar-header">
+                        <a class="mobilemenu_icon_open" href="javascript:void(0)" onClick="menusidebar(0);"> <span class="navbarclose_line1"></span> <span class="navbarclose_line2"></span></a>
+                        <nav id="navbar" class="menu-main-menu-container"><ul id="menu-main-menu" class="navbar-nav"><li id="menu-item-148" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-148"><a href="https://www.liontown.com/about/">About</a><div class="megamenu"><div class="megamenu-full"><div class="megamenu-width"><div class="megamenu-content"><div class="megamenu-content-line"><h3>About</h3><p>Liontown is an ASX listed responsible battery minerals provider. With our tier-one credentials, world-class assets and strategic partners, our mission is to power a sustainable future by ensuring a reliable supply of essential minerals.</p>
+<hr><a href="https://www.liontown.com/about/" class="btn">Learn More</a></div></div><ul><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14"><a href="https://www.liontown.com/about/who-we-are/">Who we are</a><div class="megamenu_sub"><div class="megamenu-sub-full"><ul><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-24"><a href="https://www.liontown.com/about/who-we-are/our-values/">Our Values</a></li></ul></div></div></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16"><a href="https://www.liontown.com/about/strategy/">Strategy</a><div class="megamenu_sub"><div class="megamenu-sub-full"><ul><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26"><a href="https://www.liontown.com/about/strategy/a-low-carbon-future/">A Low-Carbon Future</a></li></ul></div></div></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18"><a href="https://www.liontown.com/about/board-management/">Board &amp; Management</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20"><a href="https://www.liontown.com/about/corporate-governance/">Corporate Governance</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-22"><a href="https://www.liontown.com/about/corporate-directory/">Corporate Directory</a></li></ul></div></div></div><li id="menu-item-153" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-153"><a href="https://www.liontown.com/projects/">Projects</a><div class="megamenu"><div class="megamenu-full"><div class="megamenu-width"><div class="megamenu-content"><div class="megamenu-content-line"><h3>Projects</h3><p>We control two major hard rock lithium deposits and have ambition to grow our portfolio through exploration acquisitions and downstream processing.</p>
+<hr><a href="https://www.liontown.com/projects/" class="btn">Learn more</a></div></div><ul><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-60"><a href="https://www.liontown.com/project/kathleen-valley/">Kathleen Valley</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-61"><a href="https://www.liontown.com/project/buldania/">Buldania</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-62"><a href="https://www.liontown.com/project/downstream-expansion/">Downstream Expansion</a></li></ul></div></div></div><li id="menu-item-155" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-155"><a href="https://www.liontown.com/sustainability/">Sustainability</a><div class="megamenu"><div class="megamenu-full"><div class="megamenu-width"><div class="megamenu-content"><div class="megamenu-content-line"><h3>Sustainability</h3><p>We have a unique opportunity to design our company and operations with ESG at the centre. ESG is in our DNA.</p>
+<hr><a href="https://www.liontown.com/sustainability/" class="btn">Learn more</a></div></div><ul><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-65"><a href="https://www.liontown.com/sustainability/our-esg-approach/">Our ESG Approach</a><div class="megamenu_sub"><div class="megamenu-sub-full"><ul><li><a href="https://www.liontown.com/sustainability/our-esg-approach/respecting-protecting/">Respecting &amp; Protecting</a><div class="megamenu_sub_sub"><ul><li><a href="https://www.liontown.com/sustainability/our-esg-approach/respecting-protecting/people/">People</a></li><li><a href="https://www.liontown.com/sustainability/our-esg-approach/respecting-protecting/communities/">Communities</a></li><li><a href="https://www.liontown.com/sustainability/our-esg-approach/respecting-protecting/community-feedback/">Community Feedback</a></li></ul></div></li><li><a href="https://www.liontown.com/sustainability/our-esg-approach/partnering-with-others/">Partnering with others</a></li><li><a href="https://www.liontown.com/sustainability/our-esg-approach/developing-natural-resources-responsibly/">Developing Natural Resources Responsibly</a><div class="megamenu_sub_sub"><ul><li><a href="https://www.liontown.com/sustainability/our-esg-approach/developing-natural-resources-responsibly/decarbonisation/">Decarbonisation</a></li><li><a href="https://www.liontown.com/sustainability/our-esg-approach/developing-natural-resources-responsibly/environment/">Environment</a></li></ul></div></li><li><a href="https://www.liontown.com/sustainability/our-esg-approach/creating-social-economic-value/">Creating Social &amp; Economic Value</a></li><li><a href="https://www.liontown.com/sustainability/our-esg-approach/operating-with-integrity/">Operating with Integrity</a></li></ul></div></div></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-67"><a href="https://www.liontown.com/sustainability/our-reporting/">Our Reporting</a><div class="megamenu_sub"><div class="megamenu-sub-full"><ul><li><a href="https://www.liontown.com/sustainability/our-reporting/sustainable-development-goals/">Sustainable Development Goals</a></li><li><a href="https://www.liontown.com/sustainability/our-reporting/global-reporting-initiative/">Global Reporting Initiative</a></li><li><a href="https://www.liontown.com/sustainability/our-reporting/materiality-process/">Materiality Process</a></li></ul></div></div></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-69"><a href="https://www.liontown.com/sustainability/our-progress/">Our Progress</a></li></ul></div></div></div><li id="menu-item-151" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-151"><a href="https://www.liontown.com/investors/">Investors</a><div class="megamenu"><div class="megamenu-full"><div class="megamenu-width"><div class="megamenu-content"><div class="megamenu-content-line"><h3>Investors</h3><p>Keep up-to-date with the latest shareholder announcements, performance, reporting and key dates.</p>
+<hr><a href="https://www.liontown.com/investors/" class="btn">Learn more</a></div></div><ul><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-105"><a href="https://www.liontown.com/investors/asx-releases/">ASX Releases</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-107"><a href="https://www.liontown.com/investors/reports-presentations/">Reports &amp; Presentations</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-109"><a href="https://www.liontown.com/investors/annual-reporting/">Annual Reporting</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-111"><a href="https://www.liontown.com/investors/shareholder-information/">Shareholder Information</a><div class="megamenu_sub"><div class="megamenu-sub-full"><ul><li><a href="https://www.liontown.com/investors/shareholder-information/share-price/">Share Price</a></li><li><a href="https://www.liontown.com/investors/shareholder-information/shareholder-services/">Shareholder Services</a></li><li><a href="https://www.liontown.com/investors/shareholder-information/right-to-receive-documents/">Right to receive documents</a></li></ul></div></div></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-113"><a href="https://www.liontown.com/investors/key-dates/">Key Dates</a></li></ul></div></div></div><li id="menu-item-152" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-152"><a href="https://www.liontown.com/news-media/">News &amp; Media</a><div class="megamenu"><div class="megamenu-full"><div class="megamenu-width"><div class="megamenu-content"><div class="megamenu-content-line"><h3>News &amp; Media</h3><p>View our most recent news, updates, photos and videos from across our business.</p>
+<hr><a href="https://www.liontown.com/news-media/" class="btn">Learn more</a></div></div><ul><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-125"><a href="https://www.liontown.com/news-media/news/">News</a></li><li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-127"><a href="https://www.liontown.com/news-media/photo-video-gallery/">Photo &#038; Video Gallery</a></li></ul></div></div></div><li id="menu-item-149" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-149"><a href="https://www.liontown.com/careers/">Careers</a><div class="megamenu"><div class="megamenu-full"><div class="megamenu-width"><div class="megamenu-content"><div class="megamenu-content-line"><h3>Careers</h3><p>Liontown is an ASX listed responsible battery minerals provider. With our tier-one credentials, world-class assets and strategic partners, our mission is to power a sustainable future by ensuring a reliable supply of essential minerals, enabling the transition to a low-carbon future.</p>
+<hr><a href="https://www.liontown.com/careers/" class="btn">Learn More</a></div></div><ul><li><a href="https://jobs.ltresources.com.au/search/?createNewAlert=false&q=" target="_blank"> Search Jobs </a></li></ul></div></div></div><li id="menu-item-154" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-154"><a href="https://www.liontown.com/suppliers/">Suppliers</a><div class="megamenu"><div class="megamenu-full"><div class="megamenu-width"><div class="megamenu-content"><div class="megamenu-content-line"><h3>Suppliers</h3><p>Help us find and develop the battery mineral resources the world needs.</p>
+<hr><a href="https://www.liontown.com/suppliers/" class="btn">Learn more</a></div></div></div></div></div></ul></nav>                    </div>
+                </div>
+                <div class="header-search">
+                    <a href="javascript:void(0)" onClick="showsearch(0);" class="header-search-icon"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/header-search.svg" /></a>
+                    <a href="javascript:void(0)" onClick="showsearch(0);" class="header-search-mobile-icon"><img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/header-search.svg" /></a>
+                    <a class="mobilemenu_icon" href="javascript:void(0)" onclick="menusidebar(0);"><span class="navbar_line"></span><span class="navbar_line navbar_line2"></span><span class="navbar_line navbar_line3"></span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="header-height"></div>
+<section class="inner-banner"  style="background-image:url('https://www.liontown.com/wp-content/uploads/2023/05/News-Header-Image.jpg');">
+      <div class="inner-banner-content">
+          <h1 class="is-style-special-heading">404 – Page not found</h1>
+      </div>
+</section>
+
+<main id="content" class="inner_content common-padding">
+	<article class="is-layout-constrained">
+		<h3 class="sub-title has-primary-color has-text-color">Page not found</h3>
+		<p>You may not be able to find this page because of:</p>
+		<ol type="a">
+			<li>An <strong>out-of-date bookmark/favourite</strong></li>
+			<li>A search engine that has an <strong>out-of-date listing for us</strong></li>
+			<li>A <strong>mis-typed address</strong></li>
+		</ol>
+		<hr>
+		<p><strong>Please try one of the following pages:</strong></p>
+		<p><a href="https://www.liontown.com" class="btn blue-btn">Home Page</a> &nbsp;&nbsp;&nbsp; <a href="https://www.liontown.com/sitemap_index.xml" class="btn green-btn">Site Map</a></p>
+	</article>
+</main>
+
+<footer class="site-footer is-layout-constrained">
+    <div class="wp-block-group alignfull footer-middle is-layout-constrained">
+                    <div class="wp-block-columns is-layout-flex acknowledge-section">
+                <div class="wp-block-column is-layout-flow">                
+                    <h4 class="wp-block-heading">Acknowledgement To Country</h4>                    <p>We acknowledge the Traditional Owners of the land on which we work and recognise the intricate and deep connection to country.</p>
+<p>We pay our respects to their Elders past and present.</p>
+                </div>
+            </div>
+                <div class="wp-block-columns is-layout-flex wp-container-26">
+            <div class="wp-block-column is-layout-flow">
+                <figure class="wp-block-image size-large footer-logo">
+                    <img src="https://www.liontown.com/wp-content/themes/liontownresources/assets/images/footer-logo.svg">
+                </figure>
+                <ul class="footer-contact">
+                    <li class="email"><a href="/cdn-cgi/l/email-protection#1e777078715e727771706a716970307d7173"><span class="__cf_email__" data-cfemail="97fef9f1f8d7fbfef8f9e3f8e0f9b9f4f8fa">[email&#160;protected]</span></a></li>                    <li class="phone"><a href="tel:+61 8 6186 4600">+61 8 6186 4600</a></li>                    <li class="address">Level 2, 32 Ord Street,<br />
+West Perth, WA</li>                    <li class="address">PO Box 284, West Perth, WA 6872</li>                </ul>
+
+                <ul class="footer-social">
+                                        <li>
+                        <a href="https://www.facebook.com/liontownres/" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42">
+                                <g id="Group_5027" data-name="Group 5027" transform="translate(-1431 -7076.847)">
+                                <g id="Ellipse_88" data-name="Ellipse 88" transform="translate(1431 7076.847)" fill="none" stroke="#0080ff" class="round-c" stroke-width="1">
+                                <circle cx="21" cy="21" r="21" stroke="none"/>
+                                <circle cx="21" cy="21" r="20.5" fill="none"/>
+                                </g>
+                                <path id="Path_2012" data-name="Path 2012" d="M334.975,859.883v8.957a.234.234,0,0,0,.234.233h3.326a.233.233,0,0,0,.234-.233v-9.1h2.411a.233.233,0,0,0,.232-.214l.232-2.743a.234.234,0,0,0-.232-.253h-2.643v-1.945a.826.826,0,0,1,.826-.826h1.859a.234.234,0,0,0,.233-.234V850.78a.233.233,0,0,0-.233-.233h-3.14a3.337,3.337,0,0,0-3.337,3.337v2.644h-1.663a.234.234,0,0,0-.234.234V859.5a.233.233,0,0,0,.234.233h1.663Z" transform="translate(1114.29 6238.247)" fill="#fff" fill-rule="evenodd"/>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                                                                <li>
+                            <a href="https://x.com/LiontownRes" target="_blank">
+                                <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g id="Group_5030" data-name="Group 5029">
+                                        <g id="Ellipse_91" data-name="Ellipse 91" fill="none" stroke="#0080ff" class="round-c" stroke-width="1">
+                                            <circle cx="21" cy="21" r="21" stroke="none"/>
+                                            <circle cx="21" cy="21" r="20.5" fill="none"/>
+                                        </g>
+                                        <path d="M23.9563 19.7098L31.4352 11H29.663L23.169 18.5626L17.9823 11H12L19.8433 22.4359L12 31.5694H13.7724L20.6302 23.5831L26.1077 31.5694H32.09L23.9558 19.7098H23.9563ZM21.5288 22.5367L20.7341 21.3979L14.411 12.3367H17.1332L22.2361 19.6494L23.0307 20.7881L29.6638 30.2935H26.9415L21.5288 22.5371V22.5367Z" fill="white"/>
+                                </svg>
+                            </a>
+                        </li>
+                                                                <li>
+                            <a href="https://www.instagram.com/liontownres/" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42">
+                                    <g id="Group_5029" data-name="Group 5029" transform="translate(-1542 -7076.847)">
+                                        <g id="Ellipse_91" data-name="Ellipse 91" transform="translate(1542 7076.847)" fill="none" stroke="#0080ff" class="round-c" stroke-width="1">
+                                        <circle cx="21" cy="21" r="21" stroke="none"/>
+                                        <circle cx="21" cy="21" r="20.5" fill="none"/>
+                                        </g>
+                                        <path id="Path_8273" data-name="Path 8273" d="M509.991,853.615a1.121,1.121,0,1,0,1.121,1.121A1.12,1.12,0,0,0,509.991,853.615Zm-4.981,1.437a4.707,4.707,0,1,0,4.706,4.706A4.712,4.712,0,0,0,505.01,855.051Zm0,7.721a3.015,3.015,0,1,1,3.015-3.015A3.018,3.018,0,0,1,505.01,862.773Zm9.5-6.926a5.74,5.74,0,0,0-5.741-5.741H501.19a5.741,5.741,0,0,0-5.741,5.741v7.577a5.74,5.74,0,0,0,5.741,5.74h7.576a5.74,5.74,0,0,0,5.741-5.74Zm-1.8,7.577a3.942,3.942,0,0,1-3.943,3.942H501.19a3.943,3.943,0,0,1-3.943-3.942v-7.577a3.943,3.943,0,0,1,3.943-3.943h7.576a3.942,3.942,0,0,1,3.943,3.943Z" transform="translate(1057.551 6237.741)" fill="#fff"/>
+                                    </g>
+                                </svg>
+                            </a>
+                        </li>
+                                                                <li>
+                            <a href="https://www.youtube.com/@LiontownRes" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42">
+                                    <g id="Group_5183" data-name="Group 5183" transform="translate(-1542 -7076.847)">
+                                        <g id="Ellipse_91" data-name="Ellipse 91" transform="translate(1542 7076.847)" fill="none" stroke="#0080ff" class="round-c" stroke-width="1">
+                                        <circle cx="21" cy="21" r="21" stroke="none"/>
+                                        <circle cx="21" cy="21" r="20.5" fill="none"/>
+                                        </g>
+                                        <path id="Path_2010" data-name="Path 2010" d="M458.571,862.586a4.742,4.742,0,0,0-4.741-4.741h-12.3a4.741,4.741,0,0,0-4.741,4.741v5.763a4.741,4.741,0,0,0,4.741,4.742h12.3a4.742,4.742,0,0,0,4.741-4.742Zm-7.759,3.172-4.9,2.69c-.213.115-.4-.039-.4-.282v-5.521c0-.246.2-.4.411-.278l4.938,2.832A.322.322,0,0,1,450.811,865.759Z" transform="translate(1114.947 6232.312)" fill="#fff"/>
+                                    </g>
+                                </svg>
+                            </a>
+                        </li>
+                                                                <li>
+                            <a href="https://au.linkedin.com/company/liontown-resources-limited" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42">
+                                    <g id="Group_5184" data-name="Group 5184" transform="translate(-1597 -7076.847)">
+                                        <g id="Ellipse_92" data-name="Ellipse 92" transform="translate(1597 7076.847)" fill="none" stroke="#0080ff" class="round-c" stroke-width="1">
+                                        <circle cx="21" cy="21" r="21" stroke="none"/>
+                                        <circle cx="21" cy="21" r="20.5" fill="none"/>
+                                        </g>
+                                        <path id="Path_1173" data-name="Path 1173" d="M1267.734,169.375c.107-.138.208-.282.322-.414a3.712,3.712,0,0,1,3.229-1.236,5.417,5.417,0,0,1,.586.064,3.145,3.145,0,0,1,2.78,2.7,11.842,11.842,0,0,1,.229,2.116c.031,1.9.011,3.8.01,5.7,0,.389-.02.408-.417.408q-1.25,0-2.5,0c-.354,0-.388-.034-.388-.385,0-1.62.01-3.24-.008-4.86a8.473,8.473,0,0,0-.147-1.533,1.473,1.473,0,0,0-1.44-1.3,1.8,1.8,0,0,0-1.889.931,3.843,3.843,0,0,0-.332,1.751c-.011,1.658,0,3.315-.005,4.973,0,.408-.019.426-.431.427-.843,0-1.685-.005-2.528,0-.25,0-.35-.084-.349-.343q.008-5.028,0-10.057c0-.264.1-.34.351-.337q1.25.014,2.5,0c.26,0,.351.1.34.348-.014.342,0,.685,0,1.027Z" transform="translate(351.515 6925.448)" fill="#fff"/>
+                                        <path id="Path_1174" data-name="Path 1174" d="M1255.173,173.72q0,2.458,0,4.915c0,.406-.019.424-.431.425-.842,0-1.685-.005-2.527,0-.249,0-.351-.083-.351-.342q.008-5.027,0-10.055c0-.259.1-.343.349-.34.871.01,1.741.011,2.612,0,.275,0,.354.107.353.367C1255.169,170.368,1255.173,172.044,1255.173,173.72Z" transform="translate(358.653 6925.102)" fill="#fff"/>
+                                        <path id="Path_1175" data-name="Path 1175" d="M1253.176,155.99a1.885,1.885,0,0,1,1.918,1.89,1.907,1.907,0,0,1-1.915,1.931,1.929,1.929,0,0,1-1.94-1.913A1.9,1.9,0,0,1,1253.176,155.99Z" transform="translate(359.006 6932.095)" fill="#fff"/>
+                                    </g>
+                                </svg>
+                            </a>
+                        </li>
+                                    </ul>
+            </div>
+            <div class="wp-block-column is-layout-flow">
+                <h4 class="wp-block-heading"><a href="javascript:void(0)" onClick="showhome(0);">Home</a></h4>
+                <nav id="menu-1" class="items-justified-left is-vertical wp-block-navigation is-content-justification-left is-layout-flex wp-container-23"><ul id="menu-footer-1-menu" class="wp-block-navigation__container"><li id="menu-item-329" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-329"><a href="https://www.liontown.com/about/">About</a></li>
+<li id="menu-item-330" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-330"><a href="https://www.liontown.com/projects/">Projects</a></li>
+<li id="menu-item-331" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-331"><a href="https://www.liontown.com/sustainability/">Sustainability</a></li>
+<li id="menu-item-332" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-332"><a href="https://www.liontown.com/investors/">Investors</a></li>
+<li id="menu-item-335" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-335"><a href="https://www.liontown.com/news-media/">News &amp; Media</a></li>
+<li id="menu-item-333" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-333"><a href="https://www.liontown.com/careers/">Careers</a></li>
+<li id="menu-item-334" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-334"><a href="https://www.liontown.com/contact-us/">Contact Us</a></li>
+</ul></nav>            </div>
+            <div class="wp-block-column is-layout-flow">
+                <h4 class="wp-block-heading"><a href="javascript:void(0)" onClick="showabout(0);">More about us</a></h4>
+                <nav id="menu-2" class="items-justified-left is-vertical wp-block-navigation is-content-justification-left is-layout-flex wp-container-23"><ul id="menu-footer-2-menu" class="wp-block-navigation__container"><li id="menu-item-336" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-336"><a href="https://www.liontown.com/about/who-we-are/">Who we are</a></li>
+<li id="menu-item-337" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-337"><a href="https://www.liontown.com/about/strategy/">Strategy</a></li>
+<li id="menu-item-338" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-338"><a href="https://www.liontown.com/about/board-management/">Board &amp; Management</a></li>
+<li id="menu-item-339" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-339"><a href="https://www.liontown.com/about/corporate-governance/">Corporate Governance</a></li>
+<li id="menu-item-340" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-340"><a href="https://www.liontown.com/about/corporate-directory/">Corporate Directory</a></li>
+<li id="menu-item-341" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-341"><a href="https://www.liontown.com/sustainability/our-esg-approach/">Our ESG Approach</a></li>
+</ul></nav>            </div>
+            <div class="wp-block-column is-layout-flow">
+                <h4 class="wp-block-heading"><a href="javascript:void(0)" onClick="showinvestor(0);">Investors</a></h4>
+                <nav id="menu-3" class="items-justified-left is-vertical wp-block-navigation is-content-justification-left is-layout-flex wp-container-23"><ul id="menu-footer-3-menu" class="wp-block-navigation__container"><li id="menu-item-343" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-343"><a href="https://www.liontown.com/investors/asx-releases/">ASX Releases</a></li>
+<li id="menu-item-345" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-345"><a href="https://www.liontown.com/investors/annual-reporting/">Annual Reporting Suite</a></li>
+<li id="menu-item-344" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-344"><a href="https://www.liontown.com/investors/reports-presentations/">Reports &amp; Presentations</a></li>
+<li id="menu-item-346" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-346"><a href="https://www.liontown.com/investors/shareholder-information/">Share Holder</a></li>
+<li id="menu-item-347" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-347"><a href="https://www.liontown.com/investors/shareholder-information/share-price/">Share Price</a></li>
+</ul></nav>            </div>
+        </div>
+    </div>
+    <div class="wp-block-group alignfull footer-copyright is-layout-constrained">
+        <div class="wp-block-columns is-layout-flex wp-container-26">
+            <div class="wp-block-column is-layout-flow">
+                <p><a href="https://www.liontown.com/privacy/">Privacy</a> &nbsp;|&nbsp; <a href="https://www.liontown.com/legal/">Legal</a> </p>
+            </div>
+            <div class="wp-block-column is-layout-flow">
+               <p>&copy; 2026 Liontown Ltd &nbsp;|&nbsp; All Rights Reserved. <a class="credit_conc" target="_blank" href="https://www.concise.digital/">Website Design &amp; Hosting by concise<span>.</span>digital</a></p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js" defer></script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/liontownresources/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" src="https://www.liontown.com/wp-content/plugins/concise-asx/js/share-price.js?ver=1.0" id="concise-share-price-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js" id="fancybox-js-js"></script>
+<script type="text/javascript" src="https://www.liontown.com/wp-content/themes/liontownresources/assets/js/slick.js" id="slick-js-js"></script>
+<script type="text/javascript" src="https://www.liontown.com/wp-content/themes/liontownresources/assets/js/vanilla-tabs.min.js?ver=1.0" id="vanilla-tabs-js-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/add-to-calendar-button@2?ver=1.0" id="add-to-calendarjs-js"></script>
+<script type="text/javascript" src="https://www.liontown.com/wp-content/themes/liontownresources/assets/js/custom.js?ver=1.0" id="custom-js-js"></script>
+<script type="text/javascript" id="home-video-banner-script-js-after">
+/* <![CDATA[ */
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+			const banners = document.querySelectorAll('.home-video-banner');
+
+			banners.forEach(function (banner) {
+
+				if (banner.querySelector('.video-background')) return;
+
+				const videoWrap = document.createElement('div');
+				videoWrap.classList.add('video-background');
+
+				videoWrap.innerHTML = `
+					<iframe 
+						src='https://www.youtube.com/embed/pIRbp6Xlif8?autoplay=1&mute=1&loop=1&playlist=pIRbp6Xlif8&controls=0&modestbranding=1&rel=0&playsinline=1&enablejsapi=1'
+						frameborder='0'
+						allow='autoplay; fullscreen'
+						allowfullscreen>
+					</iframe>
+				`;
+
+				banner.prepend(videoWrap);
+			});
+
+		});
+    
+//# sourceURL=home-video-banner-script-js-after
+/* ]]> */
+</script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.liontown.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://www.liontown.com/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+
+</body>
+</html>
+
+<!-- Page supported by LiteSpeed Cache 7.8.1 on 2026-04-17 07:00:49 -->
